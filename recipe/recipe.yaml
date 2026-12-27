@@ -1,5 +1,5 @@
 context:
-  version: "0.2.0"
+  version: "0.2.1"
 
 package:
   name: jpeg2000-hdf5-plugin
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/hmaarrfk/hdf5_jpeg2000/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: a370b864d5142668dcab288905ba3574532afaefd2aa35c7a86c5616e0293d5a
+  sha256: fc20fe4a21633ec8b82ea3edfc468156b0d9e500bfd3526f80145b8f0fd48c61
 
 build:
   number: 0
